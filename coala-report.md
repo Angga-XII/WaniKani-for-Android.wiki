@@ -1,7 +1,7 @@
 # Initial findings
-https://travis-ci.org/Angga-XII/WaniKani-for-Android/builds/187890289
+https://travis-ci.org/Angga-XII/WaniKani-for-Android/builds/188210566
 
-generated .coafile: https://clbin.com/53p3g
+generated .coafile: https://clbin.com/VLWNP
 
 Status: Red
 
@@ -25,41 +25,53 @@ Which file types had errors? Every file types mentioned above
 
 ## Errors
 included here is just a portion of the errors
-<pre>|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/database/task/UserSaveTask.java
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/database/task/user_save_task.java
-
-[INFO][13:06:17] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/task/UserSaveTask.java' from 'FilenameBear'.
+<pre>Executing section Default...
 
 |    | [NORMAL] FilenameBear:
 
 |    | Filename does not follow snake naming-convention.
 
-|----|    | a/WaniKani/src/tr/xip/wanikani/content/notification/NotificationPublisher.java
+|----|    | a/WaniKani/src/tr/xip/wanikani/widget/adapter/NavigationSecondaryItemsAdapter.java
 
-|    |++++| b/WaniKani/src/tr/xip/wanikani/content/notification/notification_publisher.java
+|    |++++| b/WaniKani/src/tr/xip/wanikani/widget/adapter/navigation_secondary_items_adapter.java
 
-[INFO][13:06:17] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/content/notification/NotificationPublisher.java' from 'FilenameBear'.
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/widget/adapter/NavigationSecondaryItemsAdapter.java' from 'FilenameBear'.
 
 |    | [NORMAL] FilenameBear:
 
 |    | Filename does not follow snake naming-convention.
 
-|----|    | a/WaniKani/src/tr/xip/wanikani/client/task/callback/KanjiListGetTaskCallbacks.java
+|----|    | a/WaniKani/src/tr/xip/wanikani/client/task/callback/CriticalItemsListGetTaskCallbacks.java
 
-|    |++++| b/WaniKani/src/tr/xip/wanikani/client/task/callback/kanji_list_get_task_callbacks.java
+|    |++++| b/WaniKani/src/tr/xip/wanikani/client/task/callback/critical_items_list_get_task_callbacks.java
 
-[INFO][13:06:17] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/client/task/callback/KanjiListGetTaskCallbacks.java' from 'FilenameBear'.
+|    | [NORMAL] FilenameBear:
 
-[WARNING][13:06:17] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+|    | Filename does not follow snake naming-convention.
 
-WaniKani/res/drawable/radical_progress_indeterminate_horizontal_holo_light.xml
+|----|    | a/WaniKani/src/tr/xip/wanikani/app/fragment/card/AvailableCard.java
 
-|  20| ••••••••xmlns:android="http://schemas.android.com/apk/res/android"
+|    |++++| b/WaniKani/src/tr/xip/wanikani/app/fragment/card/available_card.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/client/task/callback/CriticalItemsListGetTaskCallbacks.java' from 'FilenameBear'.
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/app/fragment/card/AvailableCard.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/dialog_pref_screen_orientation.xml
+
+|   2| <ScrollView•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable/card_reviews_edittext_incorrect.xml
+
+|   2| <layer-list•xmlns:android="http://schemas.android.com/apk/res/android">
 
 |    | [MAJOR] InvalidLinkBear:
 
@@ -69,15 +81,445 @@ WaniKani/res/drawable/radical_progress_indeterminate_horizontal_holo_light.xml
 
 |    | Filename does not follow snake naming-convention.
 
-|----|    | a/WaniKani/src/tr/xip/wanikani/NativeKeyboard.java
+|----|    | a/WaniKani/src/tr/xip/wanikani/client/task/StudyQueueGetTask.java
 
-|    |++++| b/WaniKani/src/tr/xip/wanikani/native_keyboard.java
+|    |++++| b/WaniKani/src/tr/xip/wanikani/client/task/study_queue_get_task.java
 
-[INFO][13:06:17] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/NativeKeyboard.java' from 'FilenameBear'.
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/client/task/StudyQueueGetTask.java' from 'FilenameBear'.
 
-[WARNING][13:06:17] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/fragment_dashboard.xml
+
+|   2| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/database/task/StudyQueueSaveTask.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/database/task/study_queue_save_task.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/task/StudyQueueSaveTask.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable/oval_disabled.xml
+
+|   3| <shape•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/database/table/LevelProgressionTable.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/database/table/level_progression_table.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/table/LevelProgressionTable.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/item_radical_remaining.xml
+
+|   3| <RelativeLayout•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/dialog_legend.xml
+
+|   3| ••••xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+WaniKani/res/layout/dialog_legend.xml
+
+|   4| ••••xmlns:app="http://schemas.android.com/apk/res-auto"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res-auto
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/database/task/RecentUnlocksLoadTask.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/database/task/recent_unlocks_load_task.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/task/RecentUnlocksLoadTask.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/card_progress.xml
+
+|   3| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/header_simple.xml
+
+|   3| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/client/task/CriticalItemsListGetTask.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/client/task/critical_items_list_get_task.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/client/task/CriticalItemsListGetTask.java' from 'FilenameBear'.
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/models/Error.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/models/error.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/models/Error.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/dialog_open_source_licenses.xml
+
+|   3| ••••xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/app/activity/NotificationDetailsActivity.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/app/activity/notification_details_activity.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/app/activity/NotificationDetailsActivity.java' from 'FilenameBear'.
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/database/task/callback/CriticalItemsSaveTaskCallbacks.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/database/task/callback/critical_items_save_task_callbacks.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/task/callback/CriticalItemsSaveTaskCallbacks.java' from 'FilenameBear'.
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/client/task/callback/StudyQueueGetTaskCallbacks.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/client/task/callback/study_queue_get_task_callbacks.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/client/task/callback/StudyQueueGetTaskCallbacks.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable/list_pressed_white.xml
+
+|   3| <shape•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/activity_main.xml
+
+|   1| <android.support.v4.widget.DrawerLayout•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+WaniKani/res/layout/activity_main.xml
+
+|   2| ••••xmlns:app="http://schemas.android.com/apk/res-auto"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res-auto
+
+WaniKani/res/layout/activity_main.xml
+
+|   3| ••••xmlns:tools="http://schemas.android.com/tools"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/tools
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/activity_browser.xml
+
+|   3| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/anim/fade_in.xml
+
+|   3| <alpha•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable/selector_background_white.xml
+
+|   3| <selector•xmlns:android="http://schemas.android.com/apk/res/android"•android:enterFadeDuration="@android:integer/config_shortAnimTime"•android:exitFadeDuration="@android:integer/config_mediumAnimTime">
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | 
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+WaniKani/res/layout/dialog_pref_recent_unlocks_number.xml
+
+|   2| <ScrollView•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/content/notification/NotificationReceiver.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/content/notification/notification_receiver.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/content/notification/NotificationReceiver.java' from 'FilenameBear'.
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/models/WaniKaniItem.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/models/WaniKaniItem.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/models/wani_kani_item.java
 
 WaniKani/res/layout/card_reviews.xml
+
+|   3| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | [WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+WaniKani/res/layout/fragment_profile.xml
+
+|   2| <RelativeLayout•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+WaniKani/res/layout/fragment_profile.xml
+
+|   3| ••••xmlns:tools="http://schemas.android.com/tools"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/tools
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/models/UnlockItem.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/models/unlock_item.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/models/UnlockItem.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable/radical_progress_horizontal_holo_light.xml
+
+|  17| <layer-list•xmlns:android="http://schemas.android.com/apk/res/android">
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable/gradient_actionbar.xml
+
+|   3| <shape•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/client/task/SRSDistributionGetTask.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/client/task/s_r_s_distribution_get_task.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/client/task/SRSDistributionGetTask.java' from 'FilenameBear'.
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/models/CriticalItem.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/models/critical_item.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/models/CriticalItem.java' from 'FilenameBear'.
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/client/WaniKaniApi.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/client/wani_kani_api.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/client/WaniKaniApi.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/src/tr/xip/wanikani/client/WaniKaniApi.java
+
+|  22| ••••private•static•final•String•API_HOST•=•"https://www.wanikani.com/api/user";
+
+|    | [NORMAL] InvalidLinkBear:
+
+|    | Broken link - unable to connect to https://www.wanikani.com/api/user (HTTP Error: 404)
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable/progress_horizontal_apptheme.xml
+
+|  20| <layer-list•xmlns:android="http://schemas.android.com/apk/res/android">
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/userscripts/WaniKaniKunOn.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/userscripts/wani_kani_kun_on.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/userscripts/WaniKaniKunOn.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable/oval_apptheme_main_dark.xml
+
+|   3| <shape•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable-v21/selector_background_neutral_grid_item.xml
+
+|   3| <ripple•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/app/fragment/ProfileFragment.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/app/fragment/profile_fragment.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/app/fragment/ProfileFragment.java' from 'FilenameBear'.
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/client/task/callback/UserInfoGetTaskCallbacks.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/client/task/callback/user_info_get_task_callbacks.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/client/task/callback/UserInfoGetTaskCallbacks.java' from 'FilenameBear'.
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/userscripts/IgnoreButton.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/userscripts/ignore_button.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/userscripts/IgnoreButton.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/card_critical_items.xml
 
 |   3| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
 
@@ -93,23 +535,63 @@ WaniKani/res/layout/card_reviews.xml
 
 |    |++++| b/WaniKani/src/tr/xip/wanikani/userscripts/wani_kani_improve.java
 
-[INFO][13:06:17] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/userscripts/WaniKaniImprove.java' from 'FilenameBear'.
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/userscripts/WaniKaniImprove.java' from 'FilenameBear'.
 
-[WARNING][13:06:17] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
-|    | [NORMAL] FilenameBear:
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
-|    | Filename does not follow snake naming-convention.
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
-|----|    | a/WaniKani/AndroidManifest.xml
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
-|    |++++| b/WaniKani/android_manifest.xml
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
-[INFO][13:06:17] Applied 'ShowPatchAction' on 'WaniKani/AndroidManifest.xml' from 'FilenameBear'.
+WaniKani/res/layout/activity_item_details.xml
 
-WaniKani/AndroidManifest.xml
+|   3| <FrameLayout•xmlns:android="http://schemas.android.com/apk/res/android"
 
-|   2| <manifest•xmlns:android="http://schemas.android.com/apk/res/android"
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+WaniKani/res/layout/activity_item_details.xml
+
+|   4| ••••xmlns:app="http://schemas.android.com/apk/res-auto"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res-auto
+
+WaniKani/res/layout/activity_item_details.xml
+
+|   9| ••••<tr.xip.wanikani.widget.ObservableScrollView•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+WaniKani/res/layout/activity_item_details.xml
+
+|  10| ••••••••xmlns:app="http://schemas.android.com/apk/res-auto"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res-auto
+
+WaniKani/res/layout/activity_item_details.xml
+
+|  11| ••••••••xmlns:tools="http://schemas.android.com/tools"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/tools
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable-v21/selector_background_oval.xml
+
+|   3| <ripple•xmlns:android="http://schemas.android.com/apk/res/android"
 
 |    | [MAJOR] InvalidLinkBear:
 
@@ -119,13 +601,155 @@ WaniKani/AndroidManifest.xml
 
 |    | Filename does not follow snake naming-convention.
 
-|----|    | a/WaniKani/src/tr/xip/wanikani/client/task/StudyQueueGetTask.java
+|----|    | a/WaniKani/src/tr/xip/wanikani/client/task/RecentUnlocksListGetTask.java
 
-[INFO][13:06:17] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/client/task/StudyQueueGetTask.java' from 'FilenameBear'.
+|    |++++| b/WaniKani/src/tr/xip/wanikani/client/task/recent_unlocks_list_get_task.java
 
-[WARNING][13:06:17] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/client/task/RecentUnlocksListGetTask.java' from 'FilenameBear'.
 
-[WARNING][13:06:17] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.|    |++++| b/WaniKani/src/tr/xip/wanikani/client/task/study_queue_get_task.java
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/item_vocabulary.xml
+
+|   2| <FrameLayout•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/app/fragment/card/ProgressCard.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/app/fragment/card/progress_card.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/app/fragment/card/ProgressCard.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable/oval_burned.xml
+
+|   3| <shape•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/item_critical_grid.xml
+
+|   2| <FrameLayout•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/JapaneseIME.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/japanese_i_m_e.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/JapaneseIME.java' from 'FilenameBear'.
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/app/activity/Browser.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/app/activity/browser.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/app/activity/Browser.java' from 'FilenameBear'.
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/preference/custom/CriticalItemsNumberPreference.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/preference/custom/critical_items_number_preference.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/preference/custom/CriticalItemsNumberPreference.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/activity_notification_details.xml
+
+|   2| <ScrollView•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+WaniKani/res/layout/activity_notification_details.xml
+
+|   3| ••••xmlns:tools="http://schemas.android.com/tools"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/tools
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable/divider_48dp_left.xml
+
+|   3| <inset•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/database/task/callback/StudyQueueSaveTaskCallbacks.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/database/task/callback/study_queue_save_task_callbacks.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/task/callback/StudyQueueSaveTaskCallbacks.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/item_radical.xml
+
+|   2| <FrameLayout•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/managers/PrefManager.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/managers/pref_manager.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/managers/PrefManager.java' from 'FilenameBear'.
+
+|    | [NORMAL] FilenameBear:
+
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/ExternalFramePlacer.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/external_frame_placer.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/ExternalFramePlacer.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
 WaniKani/res/menu/menu_radicals.xml
 
@@ -147,15 +771,27 @@ WaniKani/res/menu/menu_radicals.xml
 
 |    | Filename does not follow snake naming-convention.
 
-|----|    | a/WaniKani/src/tr/xip/wanikani/utils/Fonts.java
+|----|    | a/WaniKani/src/tr/xip/wanikani/app/activity/CriticalItemsActivity.java
 
-[INFO][13:06:17] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/utils/Fonts.java' from 'FilenameBear'.
+|    |++++| b/WaniKani/src/tr/xip/wanikani/app/activity/critical_items_activity.java
 
-[WARNING][13:06:17] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.|    |++++| b/WaniKani/src/tr/xip/wanikani/utils/fonts.java
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/app/activity/CriticalItemsActivity.java' from 'FilenameBear'.
 
-WaniKani/res/drawable/radical_progress_horizontal_holo_light.xml
+|    | [NORMAL] FilenameBear:
 
-|  17| <layer-list•xmlns:android="http://schemas.android.com/apk/res/android">
+|    | Filename does not follow snake naming-convention.
+
+|----|    | a/WaniKani/src/tr/xip/wanikani/database/task/callback/CriticalItemsLoadTaskCallbacks.java
+
+|    |++++| b/WaniKani/src/tr/xip/wanikani/database/task/callback/critical_items_load_task_callbacks.java
+
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/task/callback/CriticalItemsLoadTaskCallbacks.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable-v21/selector_background.xml
+
+|   3| <ripple•xmlns:android="http://schemas.android.com/apk/res/android"
 
 |    | [MAJOR] InvalidLinkBear:
 
@@ -165,53 +801,15 @@ WaniKani/res/drawable/radical_progress_horizontal_holo_light.xml
 
 |    | Filename does not follow snake naming-convention.
 
-|----|    | a/WaniKani/src/tr/xip/wanikani/widget/adapter/NavigationSecondaryItemsAdapter.java
+|----|    | a/WaniKani/src/tr/xip/wanikani/dialogs/LevelPickerDialogFragment.java
 
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/widget/adapter/NavigationSecondaryItemsAdapter.java' from 'FilenameBear'.
+|    |++++| b/WaniKani/src/tr/xip/wanikani/dialogs/level_picker_dialog_fragment.java
 
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/dialogs/LevelPickerDialogFragment.java' from 'FilenameBear'.
 
-|    |++++| b/WaniKani/src/tr/xip/wanikani/widget/adapter/navigation_secondary_items_adapter.java
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
-WaniKani/res/drawable/progressbarincorrect_progress_indeterminate_horizontal_holo_light.xml
-
-|  20| ••••••••xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/layout/fragment_kanji.xml
-
-|   2| <RelativeLayout•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/widget/adapter/KanjiAdapter.java
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/widget/adapter/kanji_adapter.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/widget/adapter/KanjiAdapter.java' from 'FilenameBear'.
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/drawable/selector_background_white.xml
-
-|   3| <selector•xmlns:android="http://schemas.android.com/apk/res/android"•android:enterFadeDuration="@android:integer/config_shortAnimTime"•android:exitFadeDuration="@android:integer/config_mediumAnimTime">
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/drawable/list_pressed_white.xml
+WaniKani/res/drawable/list_pressed.xml
 
 |   3| <shape•xmlns:android="http://schemas.android.com/apk/res/android"
 
@@ -219,47 +817,11 @@ WaniKani/res/drawable/list_pressed_white.xml
 
 |    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
 
-|    | [NORMAL] FilenameBear:
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
-|    | Filename does not follow snake naming-convention.
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
-|----|    | a/WaniKani/src/tr/xip/wanikani/utils/Utils.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/utils/Utils.java' from 'FilenameBear'.
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/utils/utils.java
-
-WaniKani/res/layout/item_radical.xml
-
-|   2| <FrameLayout•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/layout/dialog_how_to_get_key.xml
-
-|   3| ••••xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/layout/number_picker.xml
-
-|   3| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/layout/activity_first_time.xml
+WaniKani/res/layout/fragment_navigation_drawer.xml
 
 |   1| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
 
@@ -267,407 +829,19 @@ WaniKani/res/layout/activity_first_time.xml
 
 |    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
 
-|    | [NORMAL] FilenameBear:
+WaniKani/res/layout/fragment_navigation_drawer.xml
 
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/client/task/VocabularyListGetTask.java
-
-[INFO]|    |++++| b/WaniKani/src/tr/xip/wanikani/client/task/vocabulary_list_get_task.java
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/database/task/callback/ItemsSaveTaskCallbacks.java
-
-[13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/client/task/VocabularyListGetTask.java' from 'FilenameBear'.
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/task/callback/ItemsSaveTaskCallbacks.java' from 'FilenameBear'.
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/database/task/callback/items_save_task_callbacks.java
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/graphics/bitmap/transform/BlurTransformation.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/graphics/bitmap/transform/BlurTransformation.java' from 'FilenameBear'.|    |++++| b/WaniKani/src/tr/xip/wanikani/graphics/bitmap/transform/blur_transformation.java
-
-|    | [NORMAL] FilenameBear:
-
-[INFO]|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/database/task/StudyQueueLoadTask.java
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/database/task/study_queue_load_task.java
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/models/SRSDistribution.java
-
-[13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/task/StudyQueueLoadTask.java' from 'FilenameBear'.
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/models/SRSDistribution.java' from 'FilenameBear'.
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/models/s_r_s_distribution.java
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/database/task/SrsDistributionSaveTask.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/task/SrsDistributionSaveTask.java' from 'FilenameBear'.|    |++++| b/WaniKani/src/tr/xip/wanikani/database/task/srs_distribution_save_task.java
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/client/task/RadicalsListGetTask.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/client/task/RadicalsListGetTask.java' from 'FilenameBear'.
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/client/task/radicals_list_get_task.java
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/app/activity/MainActivity.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/app/activity/MainActivity.java' from 'FilenameBear'.|    |++++| b/WaniKani/src/tr/xip/wanikani/app/activity/main_activity.java
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/userscripts/MistakeDelay.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/userscripts/MistakeDelay.java' from 'FilenameBear'.
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/userscripts/mistake_delay.java
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/widget/adapter/RadicalsAdapter.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/widget/adapter/RadicalsAdapter.java' from 'FilenameBear'.|    |++++| b/WaniKani/src/tr/xip/wanikani/widget/adapter/radicals_adapter.java
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/models/CriticalItemsList.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/models/CriticalItemsList.java' from 'FilenameBear'.
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/models/critical_items_list.java
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/utils/Blur.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/utils/Blur.java' from 'FilenameBear'.
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/utils/blur.java
-
-WaniKani/res/drawable/shadow_bottom.xml
-
-|   2| <shape•xmlns:android="http://schemas.android.com/apk/res/android">
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/drawable/oval_guru.xml
-
-|   3| <shape•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/layout/actionbar_dual_no_icon.xml
-
-|   3| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-WaniKani/res/layout/actionbar_dual_no_icon.xml
-
-|   4| ••••xmlns:tools="http://schemas.android.com/tools"
+|   2| ••••xmlns:tools="http://schemas.android.com/tools"
 
 |    | [MAJOR] InvalidLinkBear:
 
 |    | Broken link - unable to connect to http://schemas.android.com/tools
 
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
-WaniKani/res/drawable/list_focused_oval.xml
-
-|   3| <shape•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/anim/fade_controller.xml
-
-|   3| <layoutAnimation•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/drawable/selector_background_transculent.xml
-
-|   3| <selector•xmlns:android="http://schemas.android.com/apk/res/android"•android:enterFadeDuration="@android:integer/config_shortAnimTime"•android:exitFadeDuration="@android:integer/config_mediumAnimTime">
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/database/task/callback/RecentUnlocksLoadTaskCallbacks.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/task/callback/RecentUnlocksLoadTaskCallbacks.java' from 'FilenameBear'.
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/database/task/callback/recent_unlocks_load_task_callbacks.java
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/managers/PrefManager.java
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/managers/pref_manager.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/managers/PrefManager.java' from 'FilenameBear'.|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/client/WaniKaniService.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/client/WaniKaniService.java' from 'FilenameBear'.
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.|    |++++| b/WaniKani/src/tr/xip/wanikani/client/wani_kani_service.java
-
-WaniKani/res/layout/header_simple.xml
-
-|   3| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/layout/activity_web_view.xml
+WaniKani/res/layout/lastitem.xml
 
 |   2| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-WaniKani/res/layout/activity_web_view.xml
-
-|   3| ••••xmlns:tools="http://schemas.android.com/tools"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/tools
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/database/task/StudyQueueSaveTask.java
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/database/task/study_queue_save_task.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/task/StudyQueueSaveTask.java' from 'FilenameBear'.
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/widget/ObservableScrollView.java
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/widget/observable_scroll_view.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/widget/ObservableScrollView.java' from 'FilenameBear'.
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/drawable/oval_burned.xml
-
-|   3| <shape•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/preference/custom/RecentUnlocksNumberPreference.java
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/preference/custom/recent_unlocks_number_preference.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/preference/custom/RecentUnlocksNumberPreference.java' from 'FilenameBear'.
-
-[WARNING]
-
-WaniKani/res/drawable/gradient_up.xml
-
-|   3| <shape•xmlns:android="http://schemas.android.com/apk/res/android">
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/userscripts/IgnoreButton.java
-
-[13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-[INFO]|    |++++| b/WaniKani/src/tr/xip/wanikani/userscripts/ignore_button.java
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/database/task/ItemsSaveTask.java
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/database/task/items_save_task.java
-
-[13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/userscripts/IgnoreButton.java' from 'FilenameBear'.
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/task/ItemsSaveTask.java' from 'FilenameBear'.
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/drawable/kanji_progress_horizontal_holo_light.xml
-
-|  17| <layer-list•xmlns:android="http://schemas.android.com/apk/res/android">
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/models/StudyQueue.java
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/models/StudyQueue.java' from 'FilenameBear'.
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/models/study_queue.java
-
-WaniKani/res/layout/activity_critical_items.xml
-
-|   2| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | [WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-WaniKani/res/layout/item_kanji.xml
-
-|   2| <FrameLayout•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | 
-
-[WARNING]Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-WaniKani/res/layout/item_kanji_remaining.xml
-
-|   3| <RelativeLayout•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/database/task/callback/RecentUnlocksSaveTaskCallbacks.java
-
-[13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/task/callback/RecentUnlocksSaveTaskCallbacks.java' from 'FilenameBear'.
-
-[WARNING]|    |++++| b/WaniKani/src/tr/xip/wanikani/database/task/callback/recent_unlocks_save_task_callbacks.java
-
-WaniKani/res/drawable/card_reviews_edittext_correct.xml
-
-|   2| <layer-list•xmlns:android="http://schemas.android.com/apk/res/android">
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/app/fragment/KanjiFragment.java
-
-|    |++++| b/WaniKani/src/tr/xip/wanikani/app/fragment/kanji_fragment.java
-
-[13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/app/fragment/KanjiFragment.java' from 'FilenameBear'.
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-WaniKani/res/layout/fragment_message_card.xml
-
-|   3| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | 
-
-[WARNING]Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-WaniKani/res/anim/fade_out.xml
-
-|   3| <alpha•xmlns:android="http://schemas.android.com/apk/res/android"
 
 |    | [MAJOR] InvalidLinkBear:
 
@@ -679,95 +853,25 @@ WaniKani/res/anim/fade_out.xml
 
 |----|    | a/WaniKani/src/tr/xip/wanikani/widget/adapter/RecentUnlocksArrayAdapter.java
 
-[13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+|    |++++| b/WaniKani/src/tr/xip/wanikani/widget/adapter/recent_unlocks_array_adapter.java
 
-[INFO]|    |++++| b/WaniKani/src/tr/xip/wanikani/widget/adapter/recent_unlocks_array_adapter.java
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/widget/adapter/RecentUnlocksArrayAdapter.java' from 'FilenameBear'.
 
-|    | [NORMAL] FilenameBear:
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
-|    | Filename does not follow snake naming-convention.
+WaniKani/res/drawable/divider.xml
 
-|----|    | a/WaniKani/src/tr/xip/wanikani/dialogs/HowToGetKeyDialogFragment.java
-
-[13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/widget/adapter/RecentUnlocksArrayAdapter.java' from 'FilenameBear'.
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/dialogs/HowToGetKeyDialogFragment.java' from 'FilenameBear'.
-
-[WARNING]|    |++++| b/WaniKani/src/tr/xip/wanikani/dialogs/how_to_get_key_dialog_fragment.java
-
-WaniKani/res/drawable/oval_radical.xml
-
-|   3| <shape•xmlns:android="http://schemas.android.com/apk/res/android"
+|   2| <shape•xmlns:android="http://schemas.android.com/apk/res/android"
 
 |    | [MAJOR] InvalidLinkBear:
 
 |    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
 
-|    | [NORMAL] FilenameBear:
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
-|    | Filename does not follow snake naming-convention.
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
-|----|    | a/WaniKani/src/tr/xip/wanikani/database/table/LevelProgressionTable.java
-
-[13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/table/LevelProgressionTable.java' from 'FilenameBear'.
-
-[WARNING]|    |++++| b/WaniKani/src/tr/xip/wanikani/database/table/level_progression_table.java
-
-WaniKani/res/drawable/ring.xml
-
-|   3| <shape•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/app/fragment/card/ProgressCardNoTitle.java
-
-[13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-[INFO]|    |++++| b/WaniKani/src/tr/xip/wanikani/app/fragment/card/progress_card_no_title.java
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/app/fragment/card/CriticalItemsCard.java
-
-[13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/app/fragment/card/ProgressCardNoTitle.java' from 'FilenameBear'.
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/app/fragment/card/CriticalItemsCard.java' from 'FilenameBear'.
-
-[WARNING]|    |++++| b/WaniKani/src/tr/xip/wanikani/app/fragment/card/critical_items_card.java
-
-WaniKani/res/layout/card_progress_no_title.xml
-
-|   3| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
-
-|    | [MAJOR] InvalidLinkBear:
-
-|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
-
-|    | [NORMAL] FilenameBear:
-
-|    | Filename does not follow snake naming-convention.
-
-|----|    | a/WaniKani/src/tr/xip/wanikani/models/User.java
-
-[13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/models/User.java' from 'FilenameBear'.
-
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
-
-[WARNING]|    |++++| b/WaniKani/src/tr/xip/wanikani/models/user.java
-
-WaniKani/res/layout/activity_progress_details.xml
+WaniKani/res/layout/activity_settings.xml
 
 |   2| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
 
@@ -775,17 +879,27 @@ WaniKani/res/layout/activity_progress_details.xml
 
 |    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
 
-WaniKani/res/layout/activity_progress_details.xml
+WaniKani/res/layout/activity_settings.xml
 
-|   3| ••••xmlns:tools="http://schemas.android.com/tools"
+|  12| ••••••••<ScrollView•xmlns:android="http://schemas.android.com/apk/res/android"
 
 |    | [MAJOR] InvalidLinkBear:
 
-|    | Broken link - unable to connect to http://schemas.android.com/tools[13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
 
-[WARNING]
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
 
-WaniKani/res/drawable/list_pressed.xml
+WaniKani/res/drawable/pattern_diagonal_xml.xml
+
+|   2| <bitmap•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/drawable/list_focused.xml
 
 |   3| <shape•xmlns:android="http://schemas.android.com/apk/res/android"
 
@@ -797,20 +911,60 @@ WaniKani/res/drawable/list_pressed.xml
 
 |    | Filename does not follow snake naming-convention.
 
-|----|    | a/WaniKani/src/tr/xip/wanikani/models/WaniKaniItem.java
+|----|    | a/WaniKani/src/tr/xip/wanikani/database/DatabaseManager.java
 
-[13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+|    |++++| b/WaniKani/src/tr/xip/wanikani/database/database_manager.java
 
-[INFO]|    |++++| b/WaniKani/src/tr/xip/wanikani/models/wani_kani_item.java
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/DatabaseManager.java' from 'FilenameBear'.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/anim/fade_controller.xml
+
+|   3| <layoutAnimation•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
 
 |    | [NORMAL] FilenameBear:
 
 |    | Filename does not follow snake naming-convention.
 
-|----|    | a/WaniKani/src/tr/xip/wanikani/database/DatabaseManager.java
+|----|    | a/WaniKani/src/tr/xip/wanikani/NativeKeyboard.java
 
-[13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/models/WaniKaniItem.java' from 'FilenameBear'.
+|    |++++| b/WaniKani/src/tr/xip/wanikani/native_keyboard.java
 
-[INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/DatabaseManager.java' from 'FilenameBear'.
+[INFO][10:52:43] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/NativeKeyboard.java' from 'FilenameBear'.
 
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.|    |++++| b/WaniKani/src/tr/xip/wanikani/database/database_manager.java </pre>
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+[WARNING][10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+WaniKani/res/layout/activity_web_view.xml
+
+|   2| <LinearLayout•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/apk/res/android
+
+WaniKani/res/layout/activity_web_view.xml
+
+|   3| ••••xmlns:tools="http://schemas.android.com/tools"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | Broken link - unable to connect to http://schemas.android.com/tools
+
+[WARNING]
+
+WaniKani/res/layout/dialog_pref_critical_items_percentage.xml
+
+|   2| <ScrollView•xmlns:android="http://schemas.android.com/apk/res/android"
+
+|    | [MAJOR] InvalidLinkBear:
+
+|    | [10:52:43] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.
+
+[WARNING]Broken link - unable to connect to http://schemas.android.com/apk/res/android</pre>
