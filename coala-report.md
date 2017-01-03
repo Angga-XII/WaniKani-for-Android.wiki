@@ -812,5 +812,6 @@ WaniKani/res/drawable/list_pressed.xml
 
 [INFO][13:06:18] Applied 'ShowPatchAction' on 'WaniKani/src/tr/xip/wanikani/database/DatabaseManager.java' from 'FilenameBear'.
 
-[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.|    |++++| b/WaniKani/src/tr/xip/wanikani/database/database_manager.java</pre>
+[WARNING][13:06:18] Selected default action 'ShowPatchAction' for bear 'InvalidLinkBear' is not applicable. Action not applied.|    |++++| b/WaniKani/src/tr/xip/wanikani/database/database_manager.java </pre>
+
 and more in the build link
